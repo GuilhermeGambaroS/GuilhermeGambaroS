@@ -19,10 +19,10 @@ I'm a beginner developer interested in combining different technologies like pie
 <br>
 
 <div align="left">
-  <img src="./HTMLICON.svg" height="40" alt="HTML" />
-  <img src="./CSSICON.svg" height="40" alt="CSS" />
-  <img src="./JSICON.svg" height="40" alt="JavaScript" />
-  <img src="./PYTHONICON.svg" height="40" alt="Python" />
-  <img src="./CSHARPICON.svg" height="40" alt="C#" />
-  <img src="./LUAUICON.svg" height="40" alt="Luau" />
+  <img src="./Assets/HTMLICON.svg" height="40" alt="HTML" />
+  <img src="./Assets/CSSICON.svg" height="40" alt="CSS" />
+  <img src="./Assets/JSICON.svg" height="40" alt="JavaScript" />
+  <img src="./Assets/PYTHONICON.svg" height="40" alt="Python" />
+  <img src="./Assets/CSHARPICON.svg" height="40" alt="C#" />
+  <img src="./Assets/LUAUICON.svg" height="40" alt="Luau" />
 </div>
