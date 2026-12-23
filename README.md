@@ -6,34 +6,26 @@
 
 <br>
 
-<div>  
-  ### 🚀 Currently learning
-  - JavaScript, Python and C#
-  - Working with ESP32
-  - Integrating AI into my own applications and systems
-  - Building websites and basic applications
-  - Game development with Luau in Roblox Studio
-  
-  ### 🛠️ Languages & Technologies
-  - **Web:** HTML, CSS, JavaScript
-  - **Programming:** Python, C#, Luau
-  - **Hardware:** ESP32
-  - **Database:** SQL
-</div>
+<img align="right" width="46%" src="./Assets/Metrics.svg" alt="Top Languages" />
 
-<div>
-  
-  <br>
-  
-  <img src="./Assets/Metrics.svg" height="50" alt="Metrics" />
-  
-  <div align="left">
-    <img src="./Assets/HTMLICON.svg" height="38" alt="HTML" />
-    <img src="./Assets/CSSICON.svg" height="38" alt="CSS" />
-    <img src="./Assets/JSICON.svg" height="38" alt="JavaScript" />
-    <img src="./Assets/PYTHONICON.svg" height="38" alt="Python" />
-    <img src="./Assets/CSHARPICON.svg" height="38" alt="C#" />
-    <img src="./Assets/LUAUICON.svg" height="38" alt="Luau" />
-  </div>
+### 🚀 Currently learning
+- JavaScript, Python and C#
+- Working with ESP32
+- Integrating AI into my own applications and systems
+- Building websites and basic applications
+- Game development with Luau in Roblox Studio
 
+### 🛠️ Languages & Technologies
+- **Web:** HTML, CSS, JavaScript
+- **Programming:** Python, C#, Luau
+- **Hardware:** ESP32
+- **Database:** SQL
+
+<div align="right">
+  <img src="./Assets/HTMLICON.svg" height="42" width="42" alt="HTML" />&nbsp;&nbsp;&nbsp;
+  <img src="./Assets/CSSICON.svg" height="42" width="42" alt="CSS" />&nbsp;&nbsp;&nbsp;
+  <img src="./Assets/JSICON.svg" height="42" width="42" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+  <img src="./Assets/PYTHONICON.svg" height="42" width="42" alt="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="./Assets/CSHARPICON.svg" height="42" width="42" alt="C#" />&nbsp;&nbsp;&nbsp;
+  <img src="./Assets/LUAUICON.svg" height="42" width="42" alt="Luau" />
 </div>
