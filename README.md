@@ -1,16 +1,19 @@
-## Hi there 👋
+# Guilherme | Developer
 
-<!--
-**GuilhermeGambaroS/GuilhermeGambaroS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Development • AI • Electronics • Automation**
 
-Here are some ideas to get you started:
+I'm a beginner developer interested in combining different technologies like pieces of a puzzle to create something new.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+- JavaScript, Python and C#
+- Working with ESP32
+- Integrating AI into my own applications and systems
+- Building websites and basic applications
+- Game development with Luau in Roblox Studio
+
+### Languages & Technologies
+
+- **Web:** HTML, CSS, JavaScript
+- **Programming:** Python, C#, Luau
+- **Hardware:** ESP32
+- **Database:** SQL
