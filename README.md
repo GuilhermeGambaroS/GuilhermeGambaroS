@@ -6,28 +6,34 @@
 
 <br>
 
-<img align="right" width="42%" src="https://vercel.app" alt="Top Languages" />
+<div>  
+  ### 🚀 Currently learning
+  - JavaScript, Python and C#
+  - Working with ESP32
+  - Integrating AI into my own applications and systems
+  - Building websites and basic applications
+  - Game development with Luau in Roblox Studio
+  
+  ### 🛠️ Languages & Technologies
+  - **Web:** HTML, CSS, JavaScript
+  - **Programming:** Python, C#, Luau
+  - **Hardware:** ESP32
+  - **Database:** SQL
+</div>
 
-### 🚀 Currently learning
-- JavaScript, Python and C#
-- Working with ESP32
-- Integrating AI into my own applications and systems
-- Building websites and basic applications
-- Game development with Luau in Roblox Studio
+<div>
+  
+  <br>
+  
+  <img src="./Assets/Metrics.svg" height="50" alt="Metrics" />
+  
+  <div align="left">
+    <img src="./Assets/HTMLICON.svg" height="38" alt="HTML" />
+    <img src="./Assets/CSSICON.svg" height="38" alt="CSS" />
+    <img src="./Assets/JSICON.svg" height="38" alt="JavaScript" />
+    <img src="./Assets/PYTHONICON.svg" height="38" alt="Python" />
+    <img src="./Assets/CSHARPICON.svg" height="38" alt="C#" />
+    <img src="./Assets/LUAUICON.svg" height="38" alt="Luau" />
+  </div>
 
-### 🛠️ Languages & Technologies
-- **Web:** HTML, CSS, JavaScript
-- **Programming:** Python, C#, Luau
-- **Hardware:** ESP32
-- **Database:** SQL
-
-<br>
-
-<div align="left">
-  <img src="./Assets/HTMLICON.svg" height="38" alt="HTML" />
-  <img src="./Assets/CSSICON.svg" height="38" alt="CSS" />
-  <img src="./Assets/JSICON.svg" height="38" alt="JavaScript" />
-  <img src="./Assets/PYTHONICON.svg" height="38" alt="Python" />
-  <img src="./Assets/CSHARPICON.svg" height="38" alt="C#" />
-  <img src="./Assets/LUAUICON.svg" height="38" alt="Luau" />
 </div>
