@@ -1,4 +1,4 @@
-# Guilherme | Developer
+<img width="400" height="400" alt="ClintEastwoodNodGIFbyGritTV" src="https://github.com/user-attachments/assets/e52c0931-c746-4936-9fb1-fd647345e5f0" /># Guilherme | Developer
 
 **Software Development • AI • Electronics • Automation**
 
@@ -12,8 +12,12 @@ I'm a beginner developer interested in combining different technologies like pie
 - Game development with Luau in Roblox Studio
 
 ### Languages & Technologies
+<div>
+  - **Web:** HTML, CSS, JavaScript
+  - **Programming:** Python, C#, Luau
+  - **Hardware:** ESP32
+  - **Database:** SQL
+</div>
 
-- **Web:** HTML, CSS, JavaScript
-- **Programming:** Python, C#, Luau
-- **Hardware:** ESP32
-- **Database:** SQL
+
+<img width="480" height="470" alt="CodeCodingGIFbycodearock" src="https://github.com/user-attachments/assets/965178c7-690d-4e12-8ae0-0b216d690c63" />
