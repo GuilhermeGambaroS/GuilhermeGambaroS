@@ -21,7 +21,7 @@
 - **Hardware:** ESP32
 - **Database:** SQL
 
-<div align="right">
+<div align="center">
   <img src="./Assets/HTMLICON.svg" height="42" width="42" alt="HTML" />&nbsp;&nbsp;&nbsp;
   <img src="./Assets/CSSICON.svg" height="42" width="42" alt="CSS" />&nbsp;&nbsp;&nbsp;
   <img src="./Assets/JSICON.svg" height="42" width="42" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
