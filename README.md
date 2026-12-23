@@ -1,6 +1,4 @@
-<img width="400" height="400" alt="ClintEastwoodNodGIFbyGritTV" src="https://github.com/user-attachments/assets/e52c0931-c746-4936-9fb1-fd647345e5f0" /># Guilherme | Developer
-
-**Software Development • AI • Electronics • Automation**
+<h1>Software Development • AI • Electronics • Automation</h1>
 
 I'm a beginner developer interested in combining different technologies like pieces of a puzzle to create something new.
 
