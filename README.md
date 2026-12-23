@@ -1,21 +1,28 @@
-<h1>Software Development • AI • Electronics • Automation</h1>
+<h1 align="center">Software Development • AI • Electronics • Automation</h1>
 
 I'm a beginner developer interested in combining different technologies like pieces of a puzzle to create something new.
 
-### Currently learning
+### 🚀 Currently learning
 - JavaScript, Python and C#
 - Working with ESP32
 - Integrating AI into my own applications and systems
 - Building websites and basic applications
 - Game development with Luau in Roblox Studio
 
-### Languages & Technologies
-<div>
-  - **Web:** HTML, CSS, JavaScript
-  - **Programming:** Python, C#, Luau
-  - **Hardware:** ESP32
-  - **Database:** SQL
+### 🛠️ Languages & Technologies
+
+- **Web:** HTML, CSS, JavaScript
+- **Programming:** Python, C#, Luau
+- **Hardware:** ESP32
+- **Database:** SQL
+
+<br>
+
+<div align="left">
+  <img src="./HTMLICON.svg" height="40" alt="HTML" />
+  <img src="./CSSICON.svg" height="40" alt="CSS" />
+  <img src="./JSICON.svg" height="40" alt="JavaScript" />
+  <img src="./PYTHONICON.svg" height="40" alt="Python" />
+  <img src="./CSHARPICON.svg" height="40" alt="C#" />
+  <img src="./LUAUICON.svg" height="40" alt="Luau" />
 </div>
-
-
-<img width="480" height="470" alt="CodeCodingGIFbycodearock" src="https://github.com/user-attachments/assets/965178c7-690d-4e12-8ae0-0b216d690c63" />
