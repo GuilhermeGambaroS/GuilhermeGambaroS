@@ -6,26 +6,34 @@
 
 <br>
 
-<img align="right" width="46%" src="./Assets/Metrics.svg" alt="Top Languages" />
-
-### 🚀 Currently learning
-- JavaScript, Python and C#
-- Working with ESP32
-- Integrating AI into my own applications and systems
-- Building websites and basic applications
-- Game development with Luau in Roblox Studio
-
-### 🛠️ Languages & Technologies
-- **Web:** HTML, CSS, JavaScript
-- **Programming:** Python, C#, Luau
-- **Hardware:** ESP32
-- **Database:** SQL
-
-<div align="right">
-  <img src="./Assets/HTMLICON.svg" height="40" width="40" alt="HTML" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/CSSICON.svg" height="40" width="40" alt="CSS" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/JSICON.svg" height="40" width="40" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/PYTHONICON.svg" height="40" width="40" alt="Python" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/CSHARPICON.svg" height="40" width="40" alt="C#" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/LUAUICON.svg" height="40" width="40" alt="Luau" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 Currently learning</h3>
+      <ul>
+        <li>JavaScript, Python and C#</li>
+        <li>Working with ESP32</li>
+        <li>Integrating AI into my own applications and systems</li>
+        <li>Building websites and basic applications</li>
+        <li>Game development with Luau in Roblox Studio</li>
+      </ul>
+      <h3>🛠️ Languages & Technologies</h3>
+      <ul>
+        <li><b>Web:</b> HTML, CSS, JavaScript</li>
+        <li><b>Programming:</b> Python, C#, Luau</li>
+        <li><b>Hardware:</b> ESP32</li>
+        <li><b>Database:</b> SQL</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <img src="./Assets/Metrics.svg" width="100%" alt="Top Languages" />
+      <br><br><br>
+      <img src="./Assets/HTMLICON.svg" height="40" width="40" alt="HTML" />&nbsp;&nbsp;
+      <img src="./Assets/CSSICON.svg" height="40" width="40" alt="CSS" />&nbsp;&nbsp;
+      <img src="./Assets/JSICON.svg" height="40" width="40" alt="JavaScript" />&nbsp;&nbsp;
+      <img src="./Assets/PYTHONICON.svg" height="40" width="40" alt="Python" />&nbsp;&nbsp;
+      <img src="./Assets/CSHARPICON.svg" height="40" width="40" alt="C#" />&nbsp;&nbsp;
+      <img src="./Assets/LUAUICON.svg" height="40" width="40" alt="Luau" />
+    </td>
+  </tr>
+</table>
