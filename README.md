@@ -22,10 +22,10 @@
 - **Database:** SQL
 
 <div align="right">
-  <img src="./Assets/HTMLICON.svg" height="42" width="42" alt="HTML" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/CSSICON.svg" height="42" width="42" alt="CSS" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/JSICON.svg" height="42" width="42" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/PYTHONICON.svg" height="42" width="42" alt="Python" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/CSHARPICON.svg" height="42" width="42" alt="C#" />&nbsp;&nbsp;&nbsp;
-  <img src="./Assets/LUAUICON.svg" height="42" width="42" alt="Luau" />
+  <img src="./assets/HTMLICON.svg" height="40" width="40" alt="HTML" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/CSSICON.svg" height="40" width="40" alt="CSS" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/JSICON.svg" height="40" width="40" alt="JavaScript" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/PYTHONICON.svg" height="40" width="40" alt="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/CSHARPICON.svg" height="40" width="40" alt="C#" />&nbsp;&nbsp;&nbsp;
+  <img src="./assets/LUAUICON.svg" height="40" width="40" alt="Luau" />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </div>
