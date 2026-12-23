@@ -1,8 +1,10 @@
 <h1 align="center">Software Development • AI • Electronics • Automation</h1>
 
 <p align="center">
-  I'm a beginner developer interested in combining different technologies like pieces of a puzzle to create something new.
+  I'm a beginner developer interested in combining different technologies like pieces of a puzzle to create something new.<br>
+  Email: ggambaro.dev@gmail.com
 </p>
+
 
 <br>
 
