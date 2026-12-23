@@ -33,7 +33,7 @@
       <img src="./Assets/JSICON.svg" height="40" width="40" alt="JavaScript" />&nbsp;&nbsp;
       <img src="./Assets/PYTHONICON.svg" height="40" width="40" alt="Python" />&nbsp;&nbsp;
       <img src="./Assets/CSHARPICON.svg" height="40" width="40" alt="C#" />&nbsp;&nbsp;
-      <img src="./Assets/LUAICON.svg" height="40" width="40" alt="Luau" />
+      <img src="./Assets/LUAUICON.svg" height="40" width="40" alt="Luau" />
     </td>
   </tr>
 </table>
